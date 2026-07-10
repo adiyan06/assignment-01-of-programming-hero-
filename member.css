@@ -5,7 +5,7 @@
     place-content: center;
 }
 
-.secure{
+h2{
     font-weight: bold;
     text-align: center;
     font-size: 50px;
@@ -51,4 +51,29 @@
 }
 ul li::marker{
     color: rgb(2, 75, 158);
+}
+
+.box2 {
+    width: 300px;
+    background-color: rgb(7, 14, 36);
+    color: white; 
+    
+    height: 380px; 
+    padding: 20px; 
+    
+    box-sizing: border-box; 
+}
+.get-button{
+    width: 200px;
+    height: 40px;
+}
+
+.type2{
+    color: rgb(69, 178, 214);
+}
+.price2{
+    font-size: 45px;
+    font-weight:600;
+    color: rgb(255, 255, 255);
+    margin: 0;
 }
