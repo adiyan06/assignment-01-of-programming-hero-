@@ -1,0 +1,51 @@
+  .header{
+        display: flex;
+        position:fixed;
+        background-color: rgb(255, 255, 255);
+        width: 100% ;
+        height: 100px;
+        align-items: center;
+        top: 0px;
+        left: 0px;
+        right: 0px;
+        z-index: 1000;
+    }
+    .logodiv{
+        flex: 1;
+        width: 150px;
+        padding-top: 20px;
+        padding-left: 60px;
+    }
+    .navigation{
+        flex: 1;
+        text-decoration: none;
+        padding-top: 18px;
+        padding-left: -10px;
+        
+    }
+    ul{
+        color: rgb(0, 0, 0);
+        list-style: none;
+        display: flex;
+        gap: 25px;
+        cursor: pointer;
+    }
+    .register{
+        color: white;
+        display: flex;
+        flex: 1;
+        width:150px ;
+        justify-content: flex-end;
+        padding-right: 120px;
+    }
+    .reg-button1{
+        background-color: rgb(2, 75, 158);
+        color: white;
+        font-size: 15px;
+        width:150px;
+        height: 40px;
+        border: none;
+        border-radius: 3px ;
+        cursor: pointer;
+        
+    }
