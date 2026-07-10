@@ -8,23 +8,23 @@
     font-size:48px;
     font-family:Arial;
     margin-bottom:10px;
-    color:#111827;
+    color:rgb(17, 24, 39);
 }
 
 .faq-subtitle{
     font-size:18px;
-    color:#6b7280;
+    color:rgb(107, 114, 128);
     margin-bottom:45px;
 }
 
-.faq-container{
+.faqdiv{
     max-width:850px;
     margin:auto;
 }
 
 .faq details{
-    background:#fff;
-    border:1px solid #e5e7eb;
+    background:white;
+    border:1px solid rgb(134, 133, 133);
     border-radius:12px;
     margin-bottom:18px;
     box-shadow:0 5px 15px rgba(0,0,0,.05);
@@ -51,13 +51,13 @@
     right:25px;
     top:50%;
     transform:translateY(-50%);
-    color:#2563eb;
+    color:rgb(37, 99, 235);
     font-size:28px;
     font-weight:bold;
 }
 
 .faq details[open] summary::after{
-    content:"−";
+    content:"-";
 }
 
 .faq details p{
