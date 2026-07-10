@@ -23,7 +23,7 @@
         padding-left: -10px;
         
     }
-    ul{
+    .navlink{
         color: rgb(0, 0, 0);
         list-style: none;
         display: flex;
