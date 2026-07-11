@@ -13,7 +13,7 @@
  .adgm{
     margin-left: 50px;
     margin-right: 50px;
-    width: 550px;
+    width: auto;
     margin-bottom: 50px;
     border:   0.1px solid rgba(96, 96, 96, 0.2);
   
@@ -37,5 +37,5 @@
     color: rgb(96, 96, 96);
  }
 .img{
-    width: 550px;
+    width: auto;
 }
