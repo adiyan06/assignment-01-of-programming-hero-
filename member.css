@@ -56,10 +56,9 @@ ul li::marker{
     width: 300px;
     background-color: rgb(255, 255, 255);
     color: white; 
-    border-radius: 3px;
+    border-radius: 6px;
     height: 380px; 
     padding: 20px; 
-    
     box-sizing: border-box; 
 }
 .box2 {
@@ -68,20 +67,18 @@ ul li::marker{
     color: white; 
     border: 1px solid ;
     border-color: rgba(96, 96, 96,  0.3) ;
-    border-radius: 3px;
+    border-radius: 6px;
     height: 380px; 
     padding: 20px; 
-    
     box-sizing: border-box; 
 }
 .box3 {
     width: 300px;
     background-color: rgb(255, 255, 255);
     color: white; 
-    border-radius: 3px;
+    border-radius: 6px;
     height: 380px; 
     padding: 20px; 
-    
     box-sizing: border-box; 
 }
 .standard-button{
